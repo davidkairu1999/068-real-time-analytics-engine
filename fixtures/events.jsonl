@@ -1,0 +1,10 @@
+{"id":"e1","timestamp":"2026-01-01T00:00:20Z","category":"Books","value":10}
+{"id":"e2","timestamp":"2026-01-01T00:00:15Z","category":"Books","value":-4}
+{"id":"e3","timestamp":"2026-01-01T00:00:20Z","category":"Office","value":0}
+{"id":"e1","timestamp":"2026-01-01T00:00:20Z","category":"Books","value":10}
+{"id":"e4","timestamp":"2026-01-01T00:01:10Z","category":"Books","value":20}
+{"id":"late1","timestamp":"2026-01-01T00:00:59Z","category":"Books","value":999}
+{"id":"e1","timestamp":"2026-01-01T00:00:20Z","category":"Books","value":10}
+{"id":"e5","timestamp":"2026-01-01T00:01:00Z","category":"Books","value":-2}
+{"id":"e6","timestamp":"2026-01-01T00:01:11Z","category":"Office","value":1}
+{"id":"e7","timestamp":"2026-01-01T00:01:10Z","category":"Books","value":1}

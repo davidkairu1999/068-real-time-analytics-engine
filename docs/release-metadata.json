@@ -1,0 +1,39 @@
+{
+  "title": "Real-Time Analytics Engine",
+  "description": "A bounded incremental JSONL event-time engine with tumbling windows, monotonic watermarks, late-event handling, duplicate-ID checks and exact running/finalized aggregates. Personal learning remains pending.",
+  "technologies": [
+    "Python 3.12",
+    "JSONL",
+    "Event-time processing",
+    "Tumbling windows",
+    "Watermarks",
+    "Exact rational arithmetic",
+    "Subprocess pipes",
+    "pytest",
+    "GitHub Actions"
+  ],
+  "architecture": "A bounded stdin decoder feeds a finite in-memory state machine that validates identity and pre-event lateness, constructs prospective window state, checks capacity and commits one event transition. Each response is flushed immediately; accepted event-time watermarks finalize old category buckets and EOF flushes those still open without advancing time.",
+  "challenges": [
+    "Defining precise event-time boundaries and late admission while supporting out-of-order events and monotonic watermarks.",
+    "Preserving per-event state on conflicts and capacity failures while allowing watermark advancement to free active buckets.",
+    "Proving running and finalized output is observable through a real subprocess while stdin remains open."
+  ],
+  "decisions": [
+    "Use canonical UTC whole-second timestamps, integer epoch arithmetic and reduced rational averages to avoid floating-point ambiguity.",
+    "Check IDs before lateness, remember late IDs, refuse conflicting duplicates and retain finite deduplication state without eviction.",
+    "Bound payload bytes, identifiers, categories, active window-category buckets and total records; flush one response per processed event and one explicit EOF frame."
+  ],
+  "limitations": [
+    "Finite single-process in-memory state; restart loses IDs and aggregates, with no checkpoint or durable external sink.",
+    "No automatic deduplication eviction, distributed watermark coordination or exactly-once delivery guarantee.",
+    "Logical caps do not enforce OS memory or wall-clock limits; blocking input/output has no application idle timeout.",
+    "A later error preserves previously emitted stdout but does not emit a completion frame; bounded sliding windows are unimplemented."
+  ],
+  "challenge": "Add bounded sliding-window aggregation and verify its results against a batch reference. Reserved; unimplemented.",
+  "resume_draft": "Built an incremental event-time analytics engine with bounded JSONL input, tumbling windows, monotonic watermarks, late-event admission, conflict-aware deduplication and exact running/finalized aggregates, with interactive subprocess verification of output before EOF.",
+  "learningOutcomes": [
+    "Pending personal review: event-time window boundaries, pre-event watermark admission, late events and deduplication-state limits.",
+    "Pending personal walkthrough: trace atomic per-event transitions, exact rational averages, before-EOF responses and explicit finalization.",
+    "Pending independent practice: bounded sliding-window aggregation verified against a batch reference."
+  ]
+}

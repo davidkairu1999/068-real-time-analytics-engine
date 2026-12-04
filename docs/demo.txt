@@ -1,0 +1,42 @@
+Project 068 actual interactive installed CLI (Darwin, Python 3.12.2)
+Each input line is written and flushed; its response is read before sending more input.
+
+INPUT 1; OBSERVED BEFORE EOF
+{"counters": {"accepted": 1, "duplicates": 0, "late": 0, "records": 1}, "event_id": "e1", "finalized": [], "max_event_time": "2026-01-01T00:00:20Z", "running": {"average": {"denominator": 1, "numerator": 10}, "category": "books", "count": 1, "max": 10, "min": 10, "sum": 10, "window_end": "2026-01-01T00:01:00Z", "window_start": "2026-01-01T00:00:00Z"}, "state": {"buckets": 1, "ids": 1}, "type": "update", "watermark": "2026-01-01T00:00:10Z"}
+
+INPUT 2; OBSERVED BEFORE EOF
+{"counters": {"accepted": 2, "duplicates": 0, "late": 0, "records": 2}, "event_id": "e2", "finalized": [], "max_event_time": "2026-01-01T00:00:20Z", "running": {"average": {"denominator": 1, "numerator": 3}, "category": "books", "count": 2, "max": 10, "min": -4, "sum": 6, "window_end": "2026-01-01T00:01:00Z", "window_start": "2026-01-01T00:00:00Z"}, "state": {"buckets": 1, "ids": 2}, "type": "update", "watermark": "2026-01-01T00:00:10Z"}
+
+INPUT 3; OBSERVED BEFORE EOF
+{"counters": {"accepted": 3, "duplicates": 0, "late": 0, "records": 3}, "event_id": "e3", "finalized": [], "max_event_time": "2026-01-01T00:00:20Z", "running": {"average": {"denominator": 1, "numerator": 0}, "category": "office", "count": 1, "max": 0, "min": 0, "sum": 0, "window_end": "2026-01-01T00:01:00Z", "window_start": "2026-01-01T00:00:00Z"}, "state": {"buckets": 2, "ids": 3}, "type": "update", "watermark": "2026-01-01T00:00:10Z"}
+
+INPUT 4; OBSERVED BEFORE EOF
+{"counters": {"accepted": 3, "duplicates": 1, "late": 0, "records": 4}, "event_id": "e1", "finalized": [], "max_event_time": "2026-01-01T00:00:20Z", "state": {"buckets": 2, "ids": 3}, "type": "duplicate", "watermark": "2026-01-01T00:00:10Z"}
+
+INPUT 5; OBSERVED BEFORE EOF
+{"counters": {"accepted": 4, "duplicates": 1, "late": 0, "records": 5}, "event_id": "e4", "finalized": [{"average": {"denominator": 1, "numerator": 3}, "category": "books", "count": 2, "max": 10, "min": -4, "reason": "watermark", "sum": 6, "window_end": "2026-01-01T00:01:00Z", "window_start": "2026-01-01T00:00:00Z"}, {"average": {"denominator": 1, "numerator": 0}, "category": "office", "count": 1, "max": 0, "min": 0, "reason": "watermark", "sum": 0, "window_end": "2026-01-01T00:01:00Z", "window_start": "2026-01-01T00:00:00Z"}], "max_event_time": "2026-01-01T00:01:10Z", "running": {"average": {"denominator": 1, "numerator": 20}, "category": "books", "count": 1, "max": 20, "min": 20, "sum": 20, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}, "state": {"buckets": 1, "ids": 4}, "type": "update", "watermark": "2026-01-01T00:01:00Z"}
+
+INPUT 6; OBSERVED BEFORE EOF
+{"counters": {"accepted": 4, "duplicates": 1, "late": 1, "records": 6}, "event_id": "late1", "finalized": [], "max_event_time": "2026-01-01T00:01:10Z", "state": {"buckets": 1, "ids": 5}, "type": "late", "watermark": "2026-01-01T00:01:00Z"}
+
+INPUT 7; OBSERVED BEFORE EOF
+{"counters": {"accepted": 4, "duplicates": 2, "late": 1, "records": 7}, "event_id": "e1", "finalized": [], "max_event_time": "2026-01-01T00:01:10Z", "state": {"buckets": 1, "ids": 5}, "type": "duplicate", "watermark": "2026-01-01T00:01:00Z"}
+
+INPUT 8; OBSERVED BEFORE EOF
+{"counters": {"accepted": 5, "duplicates": 2, "late": 1, "records": 8}, "event_id": "e5", "finalized": [], "max_event_time": "2026-01-01T00:01:10Z", "running": {"average": {"denominator": 1, "numerator": 9}, "category": "books", "count": 2, "max": 20, "min": -2, "sum": 18, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}, "state": {"buckets": 1, "ids": 6}, "type": "update", "watermark": "2026-01-01T00:01:00Z"}
+
+INPUT 9; OBSERVED BEFORE EOF
+{"counters": {"accepted": 6, "duplicates": 2, "late": 1, "records": 9}, "event_id": "e6", "finalized": [], "max_event_time": "2026-01-01T00:01:11Z", "running": {"average": {"denominator": 1, "numerator": 1}, "category": "office", "count": 1, "max": 1, "min": 1, "sum": 1, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}, "state": {"buckets": 2, "ids": 7}, "type": "update", "watermark": "2026-01-01T00:01:01Z"}
+
+INPUT 10; OBSERVED BEFORE EOF
+{"counters": {"accepted": 7, "duplicates": 2, "late": 1, "records": 10}, "event_id": "e7", "finalized": [], "max_event_time": "2026-01-01T00:01:11Z", "running": {"average": {"denominator": 3, "numerator": 19}, "category": "books", "count": 3, "max": 20, "min": -2, "sum": 19, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}, "state": {"buckets": 2, "ids": 8}, "type": "update", "watermark": "2026-01-01T00:01:01Z"}
+
+INPUT EOF; FINAL RESPONSE
+{"counters": {"accepted": 7, "duplicates": 2, "late": 1, "records": 10}, "finalized": [{"average": {"denominator": 3, "numerator": 19}, "category": "books", "count": 3, "max": 20, "min": -2, "reason": "end_of_stream", "sum": 19, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}, {"average": {"denominator": 1, "numerator": 1}, "category": "office", "count": 1, "max": 1, "min": 1, "reason": "end_of_stream", "sum": 1, "window_end": "2026-01-01T00:02:00Z", "window_start": "2026-01-01T00:01:00Z"}], "max_event_time": "2026-01-01T00:01:11Z", "state": {"buckets": 0, "ids": 8}, "type": "end", "watermark": "2026-01-01T00:01:01Z"}
+
+SEPARATE CONFLICT SESSION; EXIT 2
+{"error": "conflicting event identifier", "line": 2, "type": "error"}
+
+VERIFIED: 10 responses observed while stdin remained open; running and finalized output before EOF.
+VERIFIED: 7 accepted / 2 duplicate / 1 late; 4 finalized buckets; exact accepted sum 26; final books-window average 19/3.
+VERIFIED: EOF flush preserves watermark; conflicting duplicate exits 2; source preserved; owned children/pipes/scratch cleaned.
